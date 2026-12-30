@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Lite Read preset",
+    "zh": "轻读助手插件"
+  },
+  "description": {
+    "en": "Index for the Lite Read (轻读助手) agent preset bundle.",
+    "zh": "轻读助手（Lite Read）Agent 预设索引。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-lite-read-preset",
+      "title": {
+        "en": "Lite Read",
+        "zh": "轻读助手"
+      },
+      "description": {
+        "en": "Agent preset between Standard and Chat with only web_search, web_fetch, and read-only local file read plus a short proactive prompt.",
+        "zh": "介于标准与聊天之间的轻量预设：仅开放联网搜索、网页抓取与本地文本只读三个工具，配合短提示词主动查证读取。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibGl0ZS1yZWFkLWFjY2VudCIgeDE9IjciIHkxPSI3IiB4Mj0iMjkiIHkyPSIzMCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjNjdDN0ZFIiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0QTY1RTgiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cGF0aCBkPSJNMTggMTguNkMxNS41IDE2LjkgMTIgMTYuNCA4IDE2LjhDNy4xIDE2LjkgNi41IDE3LjYgNi41IDE4LjVWMjYuOUM2LjUgMjcuOSA3LjMgMjguNiA4LjMgMjguNUMxMiAyOC4xIDE1LjIgMjguNyAxOCAzMC4yQzIwLjggMjguNyAyNCAyOC4xIDI3LjcgMjguNUMyOC43IDI4LjYgMjkuNSAyNy45IDI5LjUgMjYuOVYxOC41QzI5LjUgMTcuNiAyOC45IDE2LjkgMjggMTYuOEMyNCAxNi40IDIwLjUgMTYuOSAxOCAxOC42WiIgZmlsbD0idXJsKCNsaXRlLXJlYWQtYWNjZW50KSIgZmlsbC1vcGFjaXR5PSIwLjE1IiBzdHJva2U9InVybCgjbGl0ZS1yZWFkLWFjY2VudCkiIHN0cm9rZS13aWR0aD0iMi4xIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPgogIDxwYXRoIGQ9Ik0xOCAxOC42VjMwLjIiIHN0cm9rZT0idXJsKCNsaXRlLXJlYWQtYWNjZW50KSIgc3Ryb2tlLXdpZHRoPSIyLjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz4KICA8Y2lyY2xlIGN4PSIyMy41IiBjeT0iMTAuNSIgcj0iMy44IiBzdHJva2U9InVybCgjbGl0ZS1yZWFkLWFjY2VudCkiIHN0cm9rZS13aWR0aD0iMi40IiAvPgogIDxwYXRoIGQ9Ik0yMC42IDEzLjRMMTcuOCAxNi4yIiBzdHJva2U9InVybCgjbGl0ZS1yZWFkLWFjY2VudCkiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+Cjwvc3ZnPgo=",
+      "author": "fjh-nb",
+      "homepage": "https://github.com/fjh-nb/dsh-lite-read-preset#readme",
+      "repository": {
+        "url": "https://github.com/fjh-nb/dsh-lite-read-preset"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798616064,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/fjh-nb/dsh-lite-read-preset",
+            "commit": "546827d587505ccaf95f7ed4ccad0b36b5fdb3ab"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
