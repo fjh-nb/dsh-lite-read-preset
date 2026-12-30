@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Lite Read mode",
+    "description": "Adds the preset 轻读助手 (Lite Read) between Standard and chat-style modes for new sessions. It supports normal conversation plus exactly three tools: web_search, web_fetch, and read, and proactively searches the web or reads relevant local text files by problem type without waiting for explicit per-step instructions. It uses a short standalone system prompt plus only the single-line current working directory context, omitting write, edit, apply_patch, read_image, shell, directory listing, skills, subagents, and other tools; only background conversation compaction remains. Local read needs a specific path and can access any path readable by the Host process, not only the workspace; web tools depend on the configured search and fetch providers being ready. Disabling this bundle removes the preset for new sessions."
+  }
+}

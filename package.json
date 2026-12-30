@@ -1,0 +1,45 @@
+{
+  "name": "dsh-lite-read-preset",
+  "version": "1.0.0",
+  "description": "Adds the Lite Read (轻读助手) agent preset between Standard and Chat: normal conversation plus only web_search, web_fetch, and read-only local file read, driven by a short proactive prompt.",
+  "license": "MIT",
+  "author": "fjh-nb",
+  "homepage": "https://github.com/fjh-nb/dsh-lite-read-preset#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fjh-nb/dsh-lite-read-preset.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fjh-nb/dsh-lite-read-preset/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-preset",
+    "preset",
+    "lite-read"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
