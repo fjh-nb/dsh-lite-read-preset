@@ -61,7 +61,25 @@
 
 > 安装后**不会自动成为默认模式**。请在新建会话的模式选择器里选择 **轻读助手**。
 
-### 方式 A：GitHub Release 预构建包（推荐）
+### 方式 1：直接按 npm 包名安装（最简便）
+
+本插件已发布到 npm 公共仓库（包名 `dsh-lite-read-preset`）：
+
+- 在 DSH「**插件 → 添加插件**」输入框里直接填下面的包名（首次发布 24 小时内建议带 `@1.0.0` 精确版本号；发布满 24 小时后直接写 `dsh-lite-read-preset` 即可）：
+
+  ```text
+  dsh-lite-read-preset@1.0.0
+  ```
+
+- 命令行：
+
+  ```sh
+  dsh plugin --profile <profile> add dsh-lite-read-preset@1.0.0
+  ```
+
+> 提示：npm 刚发布的前几分钟，如果「添加插件」对话框右上角的「安装源」选的是中国大陆镜像源且提示找不到版本，把安装源切换为**官方 npm 源**，或改用下面的 Release 压缩包直链；镜像同步后默认镜像源即可正常安装。
+
+### 方式 2：GitHub Release 预构建包（无需经过 npm）
 
 1. 打开 DSH 的 **插件（Plugins） → 添加插件（Add plugin）**。推荐在 Desktop 应用内操作，这样会装进桌面端正在使用的 profile。
 2. 粘贴下面的 Release 压缩包地址并安装、启用：
@@ -76,7 +94,7 @@
 dsh plugin --profile <profile> add https://github.com/fjh-nb/dsh-lite-read-preset/releases/download/v1.0.0/dsh-lite-read-preset-1.0.0.tgz
 ```
 
-### 方式 B：直接从 GitHub 源码安装
+### 方式 3：直接从 GitHub 源码安装
 
 本插件没有构建步骤，也可以按标签直接装 Git 源码：
 
@@ -84,7 +102,7 @@ dsh plugin --profile <profile> add https://github.com/fjh-nb/dsh-lite-read-prese
 dsh plugin --profile <profile> add git+https://github.com/fjh-nb/dsh-lite-read-preset.git#v1.0.0
 ```
 
-### 方式 C：通过官方「发现」自定义插件索引安装
+### 方式 4：通过官方「发现」自定义插件索引安装
 
 1. 若你的界面没有 **发现（Discover）** 标签页：打开 **插件 → 实验性插件**，开启 **自定义插件索引（Custom plugin indexes）**。
 2. 打开 **插件 → 发现 → 添加索引源**，填入：
@@ -152,7 +170,8 @@ dsh plugin --profile <profile> add git+https://github.com/fjh-nb/dsh-lite-read-p
 
 ### Install
 
-- Release tarball (recommended; no build scripts): in **Plugins → Add plugin**, use `https://github.com/fjh-nb/dsh-lite-read-preset/releases/download/v1.0.0/dsh-lite-read-preset-1.0.0.tgz` or run `dsh plugin --profile <profile> add <that-url>`.
+- npm package name (simplest): published on npmjs as `dsh-lite-read-preset`. Enter `dsh-lite-read-preset@1.0.0` in **Plugins → Add plugin** (or run `dsh plugin --profile <profile> add dsh-lite-read-preset@1.0.0`). Pinning `@1.0.0` is recommended during the first 24 hours after publish because pnpm/DSH delays automatic resolution of versions younger than 24 hours. Once 24 hours have passed, `dsh-lite-read-preset` without a version works as well. If a mirror registry has not synced yet, switch the install source to official npm.
+- Release tarball (no npm needed, no build scripts): in **Plugins → Add plugin**, use `https://github.com/fjh-nb/dsh-lite-read-preset/releases/download/v1.0.0/dsh-lite-read-preset-1.0.0.tgz` or run `dsh plugin --profile <profile> add <that-url>`.
 - Git source: `dsh plugin --profile <profile> add git+https://github.com/fjh-nb/dsh-lite-read-preset.git#v1.0.0`.
 - Custom Discover index: enable the experimental **Custom plugin indexes** bundle, then add `https://raw.githubusercontent.com/fjh-nb/dsh-lite-read-preset/main/index.json` under **Plugins → Discover → Add index source**.
 - Pick **轻读助手** from the preset chip in a **new session**; it is **not** made the default preset.
